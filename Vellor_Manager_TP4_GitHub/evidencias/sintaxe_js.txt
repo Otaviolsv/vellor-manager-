@@ -1,0 +1,2 @@
+node --check: JavaScript sem erros de sintaxe.
+compileall: Python sem erros de sintaxe.

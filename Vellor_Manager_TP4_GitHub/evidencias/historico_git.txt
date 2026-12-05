@@ -1,0 +1,5 @@
+709925b Documentar especificações, fluxo, uso e limitações
+906e804 Validação final: cinco sessões independentes, fechamento do backup e roteiro de navegador
+2bb6264 B06: backup diário e teste de recuperação
+5afcdce B04-B05: corrigir busca Unicode e bloquear duplo clique de confirmação
+88b49f2 B01-B05: incremento inicial gerado e testes de regressão

@@ -1,0 +1,41 @@
+test_B01_login_logout_permissions (test_increment.Increment.test_B01_login_logout_permissions) ... 127.0.0.1 - - [04/Dec/2026 23:44:55] "GET /api/catalog HTTP/1.1" 401 -
+127.0.0.1 - - [04/Dec/2026 23:44:55] "POST /api/login HTTP/1.1" 400 -
+127.0.0.1 - - [04/Dec/2026 23:44:56] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 23:44:56] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 23:44:56] "POST /api/products HTTP/1.1" 403 -
+127.0.0.1 - - [04/Dec/2026 23:44:56] "POST /api/stock HTTP/1.1" 403 -
+127.0.0.1 - - [04/Dec/2026 23:44:56] "POST /api/logout HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 23:44:56] "GET /api/catalog HTTP/1.1" 401 -
+ok
+test_B02_save_edit (test_increment.Increment.test_B02_save_edit) ... ok
+test_B02_validation (test_increment.Increment.test_B02_validation) ... ok
+test_B03_stock (test_increment.Increment.test_B03_stock) ... ok
+test_B04_filter (test_increment.Increment.test_B04_filter) ... ok
+test_B04_performance (test_increment.Increment.test_B04_performance) ... 127.0.0.1 - - [04/Dec/2026 23:44:56] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 23:44:56] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 23:44:56] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 23:44:56] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 23:44:56] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 23:44:57] "GET /api/catalog HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 23:44:57] "GET /api/catalog HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 23:44:57] "GET /api/catalog HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 23:44:57] "GET /api/catalog HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 23:44:57] "GET /api/catalog HTTP/1.1" 200 -
+RNF01: 1000 variações, 5 requisições concorrentes, máximo 0.1646s
+ok
+test_B04_unicode_literal (test_increment.Increment.test_B04_unicode_literal) ... ok
+test_B05_atomic_rollback (test_increment.Increment.test_B05_atomic_rollback) ... ok
+test_B05_concurrency (test_increment.Increment.test_B05_concurrency) ... ok
+test_B05_insufficient_then_correct (test_increment.Increment.test_B05_insufficient_then_correct) ... 127.0.0.1 - - [04/Dec/2026 23:44:57] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 23:44:57] "POST /api/sales HTTP/1.1" 400 -
+127.0.0.1 - - [04/Dec/2026 23:44:57] "POST /api/sales HTTP/1.1" 200 -
+ok
+test_B05_multi_item_total (test_increment.Increment.test_B05_multi_item_total) ... ok
+test_B05_positive_and_duplicates (test_increment.Increment.test_B05_positive_and_duplicates) ... ok
+test_B06_backup_restore (test_increment.Increment.test_B06_backup_restore) ... B06 backup concluído: /tmp/tmpig7riza0/backup/vellor-2026-12-04.db {'products': 1, 'variants': 2, 'sales': 1, 'sale_items': 1}
+ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 2.304s
+
+OK
