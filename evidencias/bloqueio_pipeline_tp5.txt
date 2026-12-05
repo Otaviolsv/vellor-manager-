@@ -1,0 +1,31 @@
+Teste isolado com erro de sintaxe proposital em app.py.
+Código de saída: 1
+Diretório dist ausente: sim.
+1. BUILD: compilação Python e sintaxe JavaScript
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/py_compile.py", line 144, in compile
+    code = loader.source_to_code(source_bytes, dfile or file,
+                                 _optimize=optimize)
+  File "<frozen importlib._bootstrap_external>", line 1090, in source_to_code
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/tmp/tmpy10ymg9t/project/app.py", line 1
+    def erro_sintaxe(
+                    ^
+SyntaxError: '(' was never closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/tmp/tmpy10ymg9t/project/scripts/pipeline.py", line 67, in <module>
+    if __name__=='__main__': main()
+                             ~~~~^^
+  File "/tmp/tmpy10ymg9t/project/scripts/pipeline.py", line 32, in main
+    py_compile.compile(str(ROOT/n),cfile=str(Path(tmp)/(Path(n).stem+'.pyc')),doraise=True)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/py_compile.py", line 150, in compile
+    raise py_exc
+py_compile.PyCompileError:   File "/tmp/tmpy10ymg9t/project/app.py", line 1
+    def erro_sintaxe(
+                    ^
+SyntaxError: '(' was never closed
+

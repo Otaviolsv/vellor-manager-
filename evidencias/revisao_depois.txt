@@ -1,0 +1,6 @@
+test_B04_unicode_literal (test_increment.Increment.test_B04_unicode_literal) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.923s
+
+OK

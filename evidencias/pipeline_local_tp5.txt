@@ -1,0 +1,58 @@
+1. BUILD: compilação Python e sintaxe JavaScript
+2. TESTES: regressão e integração
+test_B01_login_logout_permissions (test_increment.Increment.test_B01_login_logout_permissions) ... 127.0.0.1 - - [05/Dec/2026 00:21:05] "GET /api/catalog HTTP/1.1" 401 -
+127.0.0.1 - - [05/Dec/2026 00:21:05] "POST /api/login HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 00:21:05] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 00:21:05] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 00:21:05] "POST /api/products HTTP/1.1" 403 -
+127.0.0.1 - - [05/Dec/2026 00:21:05] "POST /api/stock HTTP/1.1" 403 -
+127.0.0.1 - - [05/Dec/2026 00:21:05] "POST /api/logout HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 00:21:05] "GET /api/catalog HTTP/1.1" 401 -
+ok
+test_B02_save_edit (test_increment.Increment.test_B02_save_edit) ... ok
+test_B02_validation (test_increment.Increment.test_B02_validation) ... ok
+test_B03_stock (test_increment.Increment.test_B03_stock) ... ok
+test_B04_filter (test_increment.Increment.test_B04_filter) ... ok
+test_B04_performance (test_increment.Increment.test_B04_performance) ... 127.0.0.1 - - [05/Dec/2026 00:21:05] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 00:21:05] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 00:21:06] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 00:21:06] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 00:21:06] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 00:21:06] "GET /api/catalog HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 00:21:06] "GET /api/catalog HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 00:21:06] "GET /api/catalog HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 00:21:06] "GET /api/catalog HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 00:21:06] "GET /api/catalog HTTP/1.1" 200 -
+RNF01: 1000 variações, 5 requisições concorrentes, máximo 0.1041s
+ok
+test_B04_unicode_literal (test_increment.Increment.test_B04_unicode_literal) ... ok
+test_B05_atomic_rollback (test_increment.Increment.test_B05_atomic_rollback) ... ok
+test_B05_concurrency (test_increment.Increment.test_B05_concurrency) ... ok
+test_B05_idempotent_http_retry (test_increment.Increment.test_B05_idempotent_http_retry) ... 127.0.0.1 - - [05/Dec/2026 00:21:06] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 00:21:06] "POST /api/sales HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 00:21:06] "POST /api/sales HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 00:21:06] "POST /api/sales HTTP/1.1" 400 -
+ok
+test_B05_insufficient_then_correct (test_increment.Increment.test_B05_insufficient_then_correct) ... 127.0.0.1 - - [05/Dec/2026 00:21:06] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 00:21:06] "POST /api/sales HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 00:21:06] "POST /api/sales HTTP/1.1" 200 -
+ok
+test_B05_invalid_request_id (test_increment.Increment.test_B05_invalid_request_id) ... 127.0.0.1 - - [05/Dec/2026 00:21:06] "POST /api/login HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 00:21:06] "POST /api/sales HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 00:21:06] "POST /api/sales HTTP/1.1" 400 -
+127.0.0.1 - - [05/Dec/2026 00:21:06] "POST /api/sales HTTP/1.1" 400 -
+ok
+test_B05_multi_item_total (test_increment.Increment.test_B05_multi_item_total) ... ok
+test_B05_positive_and_duplicates (test_increment.Increment.test_B05_positive_and_duplicates) ... ok
+test_B06_backup_restore (test_increment.Increment.test_B06_backup_restore) ... B06 backup concluído: /tmp/tmp6jnsfgpo/backup/vellor-2026-12-05.db {'products': 1, 'variants': 2, 'sales': 1, 'sale_items': 1}
+ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.496s
+
+OK
+3. PACOTE: lista explícita de arquivos, sem banco ou credenciais reais
+127.0.0.1 - - [05/Dec/2026 00:21:08] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 00:21:08] "GET /api/me HTTP/1.1" 401 -
+Smoke test do pacote: página inicial HTTP 200; API sem sessão HTTP 401
+Pacote verificado: vellor-manager.zip d1bfea1ca719c480094583b4f696f1b047f2d61a3b4a09cfb974fca3cb842df7

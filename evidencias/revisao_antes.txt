@@ -1,0 +1,15 @@
+test_B04_unicode_literal (test_increment.Increment.test_B04_unicode_literal) ... FAIL
+
+======================================================================
+FAIL: test_B04_unicode_literal (test_increment.Increment.test_B04_unicode_literal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/tp4_work/vellor_manager/tests/test_increment.py", line 41, in test_B04_unicode_literal
+    self.assertEqual(len(self.store.catalog('água')),1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0 != 1
+
+----------------------------------------------------------------------
+Ran 1 test in 0.886s
+
+FAILED (failures=1)
